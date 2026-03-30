@@ -1,0 +1,74 @@
+body{
+    font-family: Times New Roman;
+}
+
+h1{
+    color: rgb(238, 238, 243);
+    text-align: center;
+    font-family: Gill Sans MT;
+    background-color: black;
+    
+}
+
+h2{
+    text-align: center;
+    color: green;
+}
+
+h3{
+    color: red;
+    margin: 40px;
+    animation: fadeIn 2s ease-in-out;
+
+}
+@keyframes fadeIn {
+    from {opacity: 0;transform:translateY(20px);}
+    to {opacity:b 1; transform:translateY(0);}
+    
+}
+
+a{
+    text-decoration: none;
+    color:black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button{
+    background: violet;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+button:hover{
+    background:violet;
+    color: aliceblue;
+
+}
+img{
+    width: 500px;
+}
+
+p{
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(158, 99, 9, 0.596);
+
+}
+
+form{
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: auto;
+    
+}
+
